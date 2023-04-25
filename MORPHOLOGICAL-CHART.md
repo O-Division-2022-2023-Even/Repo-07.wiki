@@ -1,4 +1,4 @@
-### Morphological Chart
+
 |Sl.No|Subfunctions|Means1|Mean2|Means3|Means4|
 |-----|------------|------|-----|------|------|
 |1|Sensing|IR sensor|Buzer sensor|Ultrasonic sensor|Sound sensor|
