@@ -21,6 +21,6 @@ Tarque=F*r
 r=4*97.8
 T=9.914*0.3888= 3.85 kg_cm
 
-DC motor speed=200 rpm
+DC motor speed=60 rpm
 
 No load current =60ma
