@@ -36,9 +36,9 @@ F=0.103132*9.8=1.0106936 N *9.8 = 9.904 kg
 Tarque=F*r
 r=4*0.0978=0.3888
 
-T=9.904*0.3888= 3.85 kg_cm
+T=9.904*0.3888= 3.85*1.5=5.775kg_cm
 
-DC motor speed=60 rpm
+DC geared motor speed=30 rpm
 
-No load current =60mA
+No load current =10mA
 
