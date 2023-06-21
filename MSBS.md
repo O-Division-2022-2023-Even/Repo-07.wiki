@@ -38,7 +38,7 @@ r=4*0.0978=0.3888
 
 T=9.904*0.3888= 3.85 kg_cm
 
-DC motor speed=200 rpm
+DC motor speed=60 rpm
 
-No load current =600mA
+No load current =60mA
 
