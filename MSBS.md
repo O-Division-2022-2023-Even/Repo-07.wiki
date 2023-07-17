@@ -42,18 +42,29 @@ DC geared motor speed=30 rpm
 
 No load current =10mA
 
-#second motor sizing
+# second motor sizing
 
 radius=3 cm
+
 force=M*G
+
 mass=volume*density
+
 volume=3.142*3*3*0.6=16.9668cm^3
+
 density=2.7cm^3
+
 mass=45.81036/1000=0.04581036kg
+
 force=0.448941N
+
 force=4.4041163kg
+
 torque=f*r
+
 torque=3.6kg_cm
+
 second motor is DC geared motor=60 rpm
+
 No load current=60mA
 
