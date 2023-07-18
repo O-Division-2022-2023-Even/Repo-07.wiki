@@ -11,3 +11,11 @@
 |Aluminium rod|3.142|0.2|0.004|0.00004544|0.12268|2|0.409088|0.24536||191|46.86376|
 |Nut and Bolts|||||0.5|32||16||153|2448|
 |L clamps|||||0.3|4||0.8||153|122.4|
+
+
+### Embodied Energy using a alternative methods
+|Consumables| Specifications as per the BOM||||| Qty| Total|| Unit Embodied Energy||Total Embodied Energy|
+|-|-|-|-|-|-|-|-|-|-|-|-|
+||Length(m)|Width(m)|Thickness(m)|Volume(m^3)|weight(Kg)||Volume(m^3)|weight(Kg)|MJ/(m^3)|MJ/Kg| MJ|
+|acrylic sheet
+
